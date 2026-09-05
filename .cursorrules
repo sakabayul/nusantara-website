@@ -1,0 +1,13 @@
+# Instructions for Cursor AI
+
+## Tech Stack & UI Library
+- Framework: Next.js App Router (TypeScript)
+- Styling: Tailwind CSS
+- UI Library: shadcn/ui is ALREADY initialized and configured in this project.
+
+## Component Generation Rules
+- When writing UI code, prioritize using existing `shadcn/ui` components from `@/components/ui`.
+- If a required `shadcn/ui` component is missing from `src/components/ui/`, DO NOT recreate it manually with basic HTML/Tailwind.
+- Instead, suggest or execute the terminal command to install the missing component:
+  `npx shadcn@latest add <component-name>`
+- After adding the component via CLI, import and use it from `@/components/ui/<component-name>`.
