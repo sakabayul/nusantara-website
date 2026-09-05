@@ -16,10 +16,6 @@ type NavItem = {
 const NAV_ITEMS: NavItem[] = [
   { href: "/", label: "Home" },
   { href: "/explore", label: "Explore" },
-  { href: "/regions", label: "Regions" },
-  { href: "/culture", label: "Culture" },
-  { href: "/food", label: "Food" },
-  { href: "/places", label: "Places" },
   { href: "/stories", label: "Stories" },
 ];
 
@@ -116,6 +112,7 @@ export function SiteHeader() {
   const mobileNavId = useId();
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMobileMenuOpen(false);
   }, [pathname]);
 
@@ -166,7 +163,7 @@ export function SiteHeader() {
   }, [mobileMenuOpen]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-amber-950/10 bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+    <header className="sticky top-0 z-40 border-b border-amber-950/10 bg-background/90 backdrop-blur supports-backdrop-filter:bg-background/80">
       <div className="mx-auto flex min-h-18 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"

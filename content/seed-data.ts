@@ -128,7 +128,7 @@ export const cultures: Culture[] = [
       "Alat musik bambu khas Sunda yang dimainkan dengan cara digoyangkan dan telah diakui UNESCO.",
     description:
       "Angklung adalah alat musik tradisional yang terbuat dari bambu, dimainkan dengan cara digoyangkan sehingga menghasilkan bunyi merdu. Pada 2010, UNESCO mengakui angklung sebagai Warisan Budaya Takbenda Kemanusiaan.",
-    images: [img("cul-angklung-1", "Pertunjukan angklung massal")],
+    images: [img("place-sau-1", "Pertunjukan angklung massal")],
     sources: [
       {
         id: "src-angklung-1",
@@ -260,7 +260,7 @@ export const places: Place[] = [
       "Danau kawah vulkanik berwarna putih kehijauan di dataran tinggi Ciwidey.",
     description:
       "Kawah Putih terletak di ketinggian 2.430 m di kawasan Gunung Patuha, Ciwidey. Danau kawah ini berubah warna dari hijau ke putih tergantung konsentrasi belerang dan suhu. Udaranya sejuk dengan kabut yang sering menyelimuti.",
-    images: [img("place-kawah-putih-1", "Kawah Putih dengan air berwarna hijau keputihan")],
+    images: [img("jabar-1", "Kawah Putih dengan air berwarna hijau keputihan")],
     coordinates: { lat: -7.1661, lng: 107.4023 },
     sources: [],
     relatedCultureIds: [],
@@ -311,7 +311,7 @@ export const places: Place[] = [
       "Hutan batu karst terbesar kedua di dunia yang terletak di Maros, Sulawesi Selatan.",
     description:
       "Rammang-Rammang merupakan kawasan karst seluas ribuan hektar di Kabupaten Maros. Formasi batu kapur menjulang tinggi dikelilingi sungai dan hutan tropis. Terdapat gua prasejarah dengan lukisan tangan tertua di dunia.",
-    images: [img("place-rammang-1", "Formasi karst Rammang-Rammang dari sungai")],
+    images: [img("sulsel-2", "Formasi karst Rammang-Rammang dari sungai")],
     coordinates: { lat: -4.9286, lng: 119.6486 },
     sources: [],
     relatedCultureIds: ["cul-toraja"],
@@ -332,7 +332,7 @@ export const stories: Story[] = [
     excerpt:
       "Bagaimana alat musik bambu sederhana dari tanah Sunda melintasi batas negara dan diakui sebagai warisan budaya dunia.",
     body: "Angklung berawal dari kepercayaan masyarakat Sunda kuno bahwa bunyi bambu dapat memanggil Dewi Sri, dewi kesuburan padi. Masyarakat memainkan angklung saat musim tanam dan panen sebagai bagian dari ritual pertanian.\n\nSeiring waktu, angklung berkembang melampaui fungsi ritualnya. Daeng Soetigna pada tahun 1938 menciptakan angklung dengan laras diatonis sehingga bisa memainkan lagu-lagu modern. Muridnya, Udjo Ngalagena, kemudian mendirikan Saung Angklung Udjo pada 1966 yang menjadi pusat pelestarian dan pendidikan angklung.\n\nPada 16 November 2010, UNESCO resmi mengakui angklung Indonesia sebagai Masterpiece of Oral and Intangible Heritage of Humanity. Pengakuan ini menegaskan bahwa angklung bukan sekadar alat musik, melainkan ekspresi identitas budaya yang hidup dan terus berkembang.",
-    heroImage: img("story-angklung-hero", "Anak-anak memainkan angklung bersama"),
+    heroImage: img("place-sau-1", "Anak-anak memainkan angklung bersama"),
     publishedAt: "2026-03-15",
     sources: [
       {

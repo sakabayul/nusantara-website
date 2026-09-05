@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import {
@@ -81,7 +80,7 @@ export default async function RegionDetailPage({ params }: PageProps) {
       />
 
       {/* Hero */}
-      <section className="relative isolate min-h-[420px] overflow-hidden bg-stone-950 sm:min-h-[480px]">
+      <section className="relative isolate min-h-105 overflow-hidden bg-stone-950 sm:min-h-120">
         <div className="absolute inset-0">
           <EntityImage
             media={region.coverImage}

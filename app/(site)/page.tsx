@@ -68,7 +68,7 @@ function RegionCard({ region }: { region: Region }) {
     >
       <EntityImage
         media={region.coverImage}
-        className="aspect-[4/3] w-full rounded-t-2xl"
+        className="aspect-4/3 w-full rounded-t-2xl"
       />
       <div className="flex flex-1 flex-col gap-2 p-5">
         <span className="inline-block w-fit rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-800">
@@ -105,7 +105,7 @@ function CultureCard({ culture }: { culture: Culture }) {
       {culture.images[0] && (
         <EntityImage
           media={culture.images[0]}
-          className="aspect-[3/2] w-full rounded-t-2xl"
+          className="aspect-3/2 w-full rounded-t-2xl"
         />
       )}
       <div className="flex flex-1 flex-col gap-2 p-5">
@@ -132,7 +132,7 @@ function FoodCard({ food }: { food: Food }) {
       {food.images[0] && (
         <EntityImage
           media={food.images[0]}
-          className="aspect-[3/2] w-full rounded-t-2xl"
+          className="aspect-3/2 w-full rounded-t-2xl"
         />
       )}
       <div className="flex flex-1 flex-col gap-2 p-5">
@@ -170,7 +170,7 @@ function PlaceCard({ place }: { place: Place }) {
       {place.images[0] && (
         <EntityImage
           media={place.images[0]}
-          className="aspect-[3/2] w-full rounded-t-2xl"
+          className="aspect-3/2 w-full rounded-t-2xl"
         />
       )}
       <div className="flex flex-1 flex-col gap-2 p-5">
@@ -196,7 +196,7 @@ function StoryCard({ story }: { story: Story }) {
     >
       <EntityImage
         media={story.heroImage}
-        className="aspect-[16/9] w-full shrink-0 rounded-t-2xl sm:aspect-[4/3] sm:w-56 sm:rounded-l-2xl sm:rounded-tr-none"
+        className="aspect-video w-full shrink-0 rounded-t-2xl sm:aspect-4/3 sm:w-56 sm:rounded-l-2xl sm:rounded-tr-none"
       />
       <div className="flex flex-1 flex-col justify-center gap-3 p-5 sm:p-6">
         <p className="text-xs font-medium text-stone-500">
@@ -246,7 +246,7 @@ export default async function HomePage() {
       <section className="relative isolate overflow-hidden bg-[linear-gradient(160deg,#451a03_0%,#78350f_40%,#92400e_100%)]">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[url('/images/pattern-batik.svg')] bg-[length:260px] bg-repeat opacity-[0.04]"
+          className="pointer-events-none absolute inset-0 bg-[url('/images/pattern-batik.svg')] bg-size-[260px] bg-repeat opacity-[0.04]"
         />
 
         <div className="mx-auto flex min-h-[min(85vh,680px)] w-full max-w-7xl flex-col items-center justify-center px-4 py-20 text-center sm:px-6 lg:px-8">

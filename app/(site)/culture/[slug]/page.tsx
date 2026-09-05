@@ -126,7 +126,7 @@ export default async function CultureDetailPage({ params }: PageProps) {
                     <li key={image.id}>
                       <EntityImage
                         media={image}
-                        className="aspect-[4/3] w-full rounded-2xl"
+                        className="aspect-4/3 w-full rounded-2xl"
                       />
                     </li>
                   ))}
